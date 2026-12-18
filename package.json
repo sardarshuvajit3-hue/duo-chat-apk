@@ -1,9 +1,0 @@
-{
-  "name": "duo-chat",
-  "version": "1.0.0",
-  "type": "module",
-  "dependencies": {
-    "@netlify/blobs": "^8.0.0",
-    "@netlify/functions": "^3.0.0"
-  }
-}
